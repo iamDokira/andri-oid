@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">playlist-maker-android-Alisa-Ezhova</string>
+    <string name="playlist_maker">Playlist maker</string>
+    <string name="search">Поиск</string>
+    <string name="playlist">Плейлисты</string>
+    <string name="favorites">Избранное</string>
+    <string name="settings">Настройки</string>
+
+    <string name="search_screen_text">Поиск</string>
+    <string name="search_hint">Введите строку для поиска</string>
+    <string name="clear_icon_description">Очистить</string>
+    <string name="back_icon_description">Назад</string>
+    <string name="nothing_found">Ничего не найдено</string>
+    <string name="search_error_title">Ошибка поиска</string>
+
+    <string name="dark_theme_title">Тёмная тема</string>
+    <string name="share_app">Поделиться приложением</string>
+    <string name="write_to_developers">Написать в поддержку</string>
+    <string name="user_agreement">Пользовательское соглашение</string>
+
+    <string name="share_app_text">Попробуй крутое приложение Playlist Maker!</string>
+    <string name="developer_email">sabitoffratmir@yandex.ru</string>
+    <string name="email_subject">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
+    <string name="email_body">Спасибо разработчикам и разработчицам за крутое приложение!</string>
+    <string name="user_agreement_url">https://practicum.yandex.ru/</string>
+
+    <string name="track_image_description">Трек</string>
+    <string name="navigate_icon_description">Перейти</string>
+</resources>
